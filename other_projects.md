@@ -1,9 +1,3 @@
-## games
-[https://sebsong.itch.io/](https://sebsong.itch.io/)
-
-## art
-[https://artstation.com/sebsong](https://artstation.com/sebsong)
-
 ## projects
 
 ### löve 2d
